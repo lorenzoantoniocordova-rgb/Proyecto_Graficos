@@ -1,0 +1,40 @@
+mi_proyecto_reservas/
+│
+├── data/
+│   ├── raw/                 # Archivos Excel originales sin procesar
+│   ├── processed/           # Datos limpios, transformados
+│   └── outputs/             # Resultados numéricos: CSV, Excel, etc.
+│
+├── notebooks/               # Jupyter notebooks para pruebas y análisis
+│
+├── src/
+│   ├── __init__.py
+│   │
+│   ├── config/
+│   │   └── settings.py      # Rutas, parámetros globales, configuración del proyecto
+│   │
+│   ├── data_loading/
+│   │   └── excel_reader.py  # Funciones para leer y validar archivos Excel
+│   │
+│   ├── processing/
+│   │   ├── clean_data.py    # Limpieza, estandarización, manejo de nulos
+│   │   ├── transform_data.py# Cálculos intermedios, joins, categorización
+│   │   └── forecast.py      # Modelos de pronóstico (ARIMA, regresión, decline curve, etc.)
+│   │
+│   ├── calculations/
+│   │   ├── production.py    # Cálculos de producción por reservas
+│   │   ├── acumulado.py     # Cálculo de volumen acumulado
+│   │   └── incremental.py   # Cálculo de reservas incrementales
+│   │
+│   ├── visualization/
+│   │   ├── charts_production.py     # Gráficas de producción vs tiempo
+│   │   ├── charts_acumulado.py       # Gráficas de acumulado
+│   │   └── charts_incremental.py     # Gráficas de incremental
+│   │
+│   ├── reports/
+│   │   └── report_generator.py # Genera PDFs, dashboards o reportes automáticos
+│   │
+│   └── main.py              # Script principal del programa
+│
+├── requirements.txt         # Librerías requeridas
+└── README.md                # Documentación del proyecto
